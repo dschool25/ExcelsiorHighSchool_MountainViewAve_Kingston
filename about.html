@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the history, mission and vision of Excelsior High School, Jamaica.">
+    <title>About Us | Excelsior High School</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/portal.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/teachers.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="brand">
+                <img src="assets/ekkicrest.jpg" alt="Excelsior High School crest" class="school-crest">
+                <span class="brand-name">EXCELSIOR HIGH SCHOOL<small>Jamaica</small></span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About Us</a>
+                <a href="about.html#teachers">Teachers</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">Get to Know Us</p>
+                <h1>About Excelsior</h1>
+                <p>Our history, purpose and commitment to education.</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container about-grid">
+                <div>
+                    <p class="eyebrow">Our History</p>
+                    <h2>A Legacy of <span>Education</span></h2>
+
+                    <p>Excelsior High School was founded on January 19, 1931, by Mr. Aston Wesley Powell. The school began at 8 Hampton Street in Campbell Town, Kingston, with just five students.</p>
+
+                    <p>As student enrolment increased, the school moved to the former Earl's Court Hotel at 18 North Street in 1934. In 1949, Excelsior relocated to its present location at 137 Mountain View Avenue, where it established its permanent home.</p>
+
+                    <p>In 1951, the school was acquired by the Methodist Church in Jamaica. Its development continued over the years, becoming part of the wider Excelsior Education Centre, which provides educational opportunities at different levels.</p>
+
+                    <p>Today, Excelsior High School continues to serve students and the wider Jamaican community.</p>
+                </div>
+
+                <div class="about-panel">
+                    <img src="assets/ekkicrest.jpg" alt="Excelsior High School crest" class="about-crest">
+                    <h3>Excelsior High School</h3>
+                    <p>Founded January 19, 1931</p>
+                    <div class="panel-line"></div>
+                    <p>Age Animo</p>
+                    <p>Do it with thy might.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="values-section section-padding">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Our Purpose</p>
+                    <h2>Mission and Vision</h2>
+                    <p>The principles that guide the school's educational community.</p>
+                </div>
+
+                <div class="mission-grid">
+                    <article class="mission-card">
+                        <div class="value-icon">◎</div>
+                        <h3>Our Mission</h3>
+                        <p>To promote and facilitate high-quality academic, social and spiritual development for students from different backgrounds through comprehensive curricular and co-curricular programmes, supported by motivated staff and dedicated stakeholders, preparing students for life and the world.</p>
+                    </article>
+
+                    <article class="mission-card">
+                        <div class="value-icon">✦</div>
+                        <h3>Our Vision</h3>
+                        <p>To develop well-rounded students and maintain a culture of excellence in academics, sports and socio-cultural activities, while building unity, school pride and making a meaningful contribution to community and nation-building.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">School Life</p>
+                    <h2>Opportunities to Excel</h2>
+                    <p>Students have opportunities to develop their interests and talents through different aspects of school life.</p>
+                </div>
+
+                <div class="activity-grid">
+                    <article class="activity-card activity-one">
+                        <span>01</span>
+                        <h3>Academics</h3>
+                        <p>Learning and developing the knowledge and skills needed for future opportunities.</p>
+                    </article>
+
+                    <article class="activity-card activity-two">
+                        <span>02</span>
+                        <h3>Sports</h3>
+                        <p>Participating in sporting activities and developing teamwork and discipline.</p>
+                    </article>
+
+                    <article class="activity-card activity-three">
+                        <span>03</span>
+                        <h3>Clubs and Societies</h3>
+                        <p>Exploring interests, building friendships and contributing to school activities.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="section-padding values-section" id="teachers">
+            <div class="container portal-page">
+                <div class="section-heading">
+                    <p class="eyebrow">Our Staff</p>
+                    <h2>Teacher Directory</h2>
+                    <p>Our teachers and the academic subjects they are assigned to.</p>
+                </div>
+
+                <section class="card">
+                    <div class="card-heading">
+                        <h2>Teachers and Subjects</h2>
+                        <div>
+                            <label for="subjectFilter">Show subject</label>
+                            <select id="subjectFilter">
+                                <option value="">All subjects</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr><th>Teacher</th><th>Subject</th><th>Department</th></tr>
+                            </thead>
+                            <tbody id="teacherBody"></tbody>
+                        </table>
+                    </div>
+
+                </section>
+            </div>
+        </section>
+
+        <section class="section-padding" id="admissions">
+            <div class="container portal-page">
+                <div class="section-heading">
+                    <p class="eyebrow">Join Excelsior</p>
+                    <h2>Admissions</h2>
+                    <p>Excelsior High School serves boys and girls from Grade 7 to Grade 13.</p>
+                </div>
+
+                <div class="admission-grid">
+                    <article class="card">
+                        <h3>Grade 7 Entry</h3>
+                        <p>Students enter Grade 7 through placement by the Ministry of Education, based on their Primary Exit Profile (PEP) results and the school choices made by their parents.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Transfers</h3>
+                        <p>Parents who want a student to transfer into another grade should contact the school to ask about available spaces and the documents needed.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Sixth Form (Grades 12–13)</h3>
+                        <p>Students interested in sixth form should contact the school about entry requirements and subject choices.</p>
+                    </article>
+                </div>
+                <p class="note"><a href="contact.html" class="text-link">Contact the school about admissions <span>→</span></a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <a href="index.html" class="footer-brand">EXCELSIOR HIGH SCHOOL</a>
+                <p>Age Animo — Do it with thy might.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="about.html#teachers">Teachers</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html">Login</a>
+            </div>
+
+            <p class="copyright">© <span id="year"></span> Excelsior High School. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

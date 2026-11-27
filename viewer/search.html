@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Search | Excelsior High School</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/portal.css">
+    <script src="../js/main.js" defer></script>
+    <script src="../js/auth.js" defer></script>
+    <script src="../js/search.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="../index.html" class="brand">
+                <img src="../assets/ekkicrest.jpg" alt="Excelsior High School crest" class="school-crest">
+                <span class="brand-name">EXCELSIOR HIGH SCHOOL<small>Jamaica</small></span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About Us</a>
+                <a href="../about.html#teachers">Teachers</a>
+                <a href="../contact.html">Contact</a>
+                <a href="../login.html">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">Read-only Viewer</p>
+                <h1>Universal Search</h1>
+                <p>Look up a student's profile, grades and financial statement in one place.</p>
+            </div>
+        </section>
+
+        <div class="container portal-page">
+            <nav class="portal-subnav" aria-label="Read-only viewer pages">
+                <a href="../viewer/search.html" class="current">Universal Search</a>
+                <a href="../viewer/reports.html">Reporting Platform</a>
+                <span class="who" id="whoAmI"></span>
+                <button type="button" id="logoutButton" class="portal-button small light">Log Out</button>
+            </nav>
+        </div>
+
+        <div class="container portal-page section-padding">
+            <section class="card">
+                <h2>Search</h2>
+                <form id="searchForm" class="search-row">
+                    <div>
+                        <label for="searchInput">Student name or ID</label>
+                        <input id="searchInput" type="search" placeholder="Name or ID, e.g., 1001">
+                    </div>
+                    <div>
+                        <label for="recordType">Record type</label>
+                        <select id="recordType">
+                            <option value="all">All records</option>
+                            <option value="profile">Profile only</option>
+                            <option value="grades">Grades only</option>
+                            <option value="finance">Financial statement only</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="portal-button">Search</button>
+                </form>
+            </section>
+
+            <div id="results"></div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <a href="../index.html" class="footer-brand">EXCELSIOR HIGH SCHOOL</a>
+                <p>Age Animo — Do it with thy might.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About Us</a>
+                <a href="../about.html#teachers">Teachers</a>
+                <a href="../contact.html">Contact</a>
+                <a href="../login.html">Login</a>
+            </div>
+
+            <p class="copyright">© <span id="year"></span> Excelsior High School. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

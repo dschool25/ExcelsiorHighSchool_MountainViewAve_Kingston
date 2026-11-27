@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Excelsior High School, located at Mountain View Avenue in Kingston, Jamaica.">
+    <title>Contact Us | Excelsior High School</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="brand">
+                <img src="assets/ekkicrest.jpg" alt="Excelsior High School crest" class="school-crest">
+                <span class="brand-name">EXCELSIOR HIGH SCHOOL<small>Jamaica</small></span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="about.html#teachers">Teachers</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="login.html">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">We Are Here to Help</p>
+                <h1>Contact Us</h1>
+                <p>Get in touch with Excelsior High School.</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container contact-grid">
+                <div class="contact-information">
+                    <p class="eyebrow">Get in Touch</p>
+                    <h2>We'd Love to <span>Hear From You</span></h2>
+                    <p>For enquiries and further information, you can contact Excelsior High School using the details below or visit the school's official website.</p>
+
+                    <div class="contact-detail">
+                        <div class="contact-icon">⌖</div>
+                        <div>
+                            <h3>School Address</h3>
+                            <p>137 Mountain View Avenue,<br>Kingston 3, Jamaica W.I.</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="contact-icon">☎</div>
+                        <div>
+                            <h3>Telephone</h3>
+                            <p>876-861-9516</p>
+                            <p>(876) 938-0751-2</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="contact-icon">▤</div>
+                        <div>
+                            <h3>Fax</h3>
+                            <p>(876) 938-0744</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="contact-icon">⌘</div>
+                        <div>
+                            <h3>Official Website</h3>
+                            <p><a href="https://www.excelsiorhighja.org/" target="_blank" rel="noopener noreferrer" class="text-link">www.excelsiorhighja.org</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                    <h2>Send Us a Message</h2>
+                    <p>Complete the form below with your enquiry.</p>
+
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Enter the subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+                        <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <a href="index.html" class="footer-brand">EXCELSIOR HIGH SCHOOL</a>
+                <p>Age Animo — Do it with thy might.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="about.html#teachers">Teachers</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html">Login</a>
+            </div>
+
+            <p class="copyright">© <span id="year"></span> Excelsior High School. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

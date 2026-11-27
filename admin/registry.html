@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registry | Excelsior High School</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/portal.css">
+    <script src="../js/main.js" defer></script>
+    <script src="../js/auth.js" defer></script>
+    <script src="../js/registry.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="../index.html" class="brand">
+                <img src="../assets/ekkicrest.jpg" alt="Excelsior High School crest" class="school-crest">
+                <span class="brand-name">EXCELSIOR HIGH SCHOOL<small>Jamaica</small></span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About Us</a>
+                <a href="../about.html#teachers">Teachers</a>
+                <a href="../contact.html">Contact</a>
+                <a href="../login.html">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">Administrator</p>
+                <h1>Student Registry</h1>
+                <p>Register students, update their profiles and group them by semester.</p>
+            </div>
+        </section>
+
+        <div class="container portal-page">
+            <nav class="portal-subnav" aria-label="Administrator pages">
+                <a href="../admin/registry.html" class="current">Student Registry</a>
+                <a href="../admin/matrix.html">Academic Matrix</a>
+                <a href="../admin/ledger.html">Financial Ledger</a>
+                <span class="who" id="whoAmI"></span>
+                <button type="button" id="logoutButton" class="portal-button small light">Log Out</button>
+            </nav>
+        </div>
+
+        <div class="container portal-page section-padding">
+            <div class="two-columns wide-right">
+                <section class="card">
+                    <h2 id="formTitle">Register a Student</h2>
+                    <form id="registryForm" novalidate>
+                        <label for="regId">Student ID</label>
+                        <input id="regId" type="text" inputmode="numeric" maxlength="6" placeholder="e.g., 1001">
+
+                        <label for="regName">Full Name</label>
+                        <input id="regName" type="text" placeholder="First and last name">
+
+                        <label for="regClass">Class</label>
+                        <select id="regClass">
+                            <option value="">Select a class</option>
+                            <option>Grade 7A</option><option>Grade 8A</option><option>Grade 9A</option>
+                            <option>Grade 10A</option><option>Grade 10B</option><option>Grade 11A</option>
+                        </select>
+
+                        <label for="regSemester">Enrolment Cohort (Semester)</label>
+                        <select id="regSemester">
+                            <option value="">Select a semester</option>
+                            <option>Semester 1, 2026-27</option>
+                            <option>Semester 2, 2026-27</option>
+                        </select>
+
+                        <label for="regEmail">Parent/Guardian Email</label>
+                        <input id="regEmail" type="email" placeholder="e.g., parent@email.com">
+
+                        <div class="button-row">
+                            <button type="submit" id="saveButton" class="portal-button">Register Student</button>
+                            <button type="button" id="cancelEdit" class="portal-button light hidden">Cancel</button>
+                        </div>
+                    </form>
+                    <p id="message" class="message" role="status"></p>
+                </section>
+
+                <section class="card">
+                    <div class="card-heading">
+                        <h2>Registered Students</h2>
+                        <div>
+                            <label for="cohortFilter">Cohort</label>
+                            <select id="cohortFilter">
+                                <option value="">All semesters</option>
+                                <option>Semester 1, 2026-27</option>
+                                <option>Semester 2, 2026-27</option>
+                            </select>
+                        </div>
+                    </div>
+                    <p id="countText" class="note"></p>
+                    <div class="table-wrap">
+                        <table>
+                            <thead>
+                                <tr><th>ID</th><th>Name</th><th>Class</th><th>Semester</th><th>Actions</th></tr>
+                            </thead>
+                            <tbody id="registryBody"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <a href="../index.html" class="footer-brand">EXCELSIOR HIGH SCHOOL</a>
+                <p>Age Animo — Do it with thy might.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About Us</a>
+                <a href="../about.html#teachers">Teachers</a>
+                <a href="../contact.html">Contact</a>
+                <a href="../login.html">Login</a>
+            </div>
+
+            <p class="copyright">© <span id="year"></span> Excelsior High School. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

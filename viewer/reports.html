@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporting Platform | Excelsior High School</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/portal.css">
+    <script src="../js/main.js" defer></script>
+    <script src="../js/auth.js" defer></script>
+    <script src="../js/reports.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="../index.html" class="brand">
+                <img src="../assets/ekkicrest.jpg" alt="Excelsior High School crest" class="school-crest">
+                <span class="brand-name">EXCELSIOR HIGH SCHOOL<small>Jamaica</small></span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About Us</a>
+                <a href="../about.html#teachers">Teachers</a>
+                <a href="../contact.html">Contact</a>
+                <a href="../login.html">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">Read-only Viewer</p>
+                <h1>Reporting Platform</h1>
+                <p>Choose a report and filter it. All figures are read-only.</p>
+            </div>
+        </section>
+
+        <div class="container portal-page">
+            <nav class="portal-subnav" aria-label="Read-only viewer pages">
+                <a href="../viewer/search.html">Universal Search</a>
+                <a href="../viewer/reports.html" class="current">Reporting Platform</a>
+                <span class="who" id="whoAmI"></span>
+                <button type="button" id="logoutButton" class="portal-button small light">Log Out</button>
+            </nav>
+        </div>
+
+        <div class="container portal-page section-padding">
+            <section class="card">
+                <h2>Report Options</h2>
+                <div class="search-row">
+                    <div>
+                        <label for="reportType">Report</label>
+                        <select id="reportType">
+                            <option value="enrolment">Enrolment by class</option>
+                            <option value="grades">Average score by subject</option>
+                            <option value="fees">Fee status summary</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="semesterFilter">Semester</label>
+                        <select id="semesterFilter">
+                            <option value="">All semesters</option>
+                            <option>Semester 1, 2026-27</option>
+                            <option>Semester 2, 2026-27</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 id="reportTitle">Report</h2>
+                <div id="reportOutput"></div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <a href="../index.html" class="footer-brand">EXCELSIOR HIGH SCHOOL</a>
+                <p>Age Animo — Do it with thy might.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About Us</a>
+                <a href="../about.html#teachers">Teachers</a>
+                <a href="../contact.html">Contact</a>
+                <a href="../login.html">Login</a>
+            </div>
+
+            <p class="copyright">© <span id="year"></span> Excelsior High School. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

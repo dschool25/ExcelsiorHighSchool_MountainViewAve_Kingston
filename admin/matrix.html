@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Matrix | Excelsior High School</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/portal.css">
+    <script src="../js/main.js" defer></script>
+    <script src="../js/auth.js" defer></script>
+    <script src="../js/matrix.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="../index.html" class="brand">
+                <img src="../assets/ekkicrest.jpg" alt="Excelsior High School crest" class="school-crest">
+                <span class="brand-name">EXCELSIOR HIGH SCHOOL<small>Jamaica</small></span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About Us</a>
+                <a href="../about.html#teachers">Teachers</a>
+                <a href="../contact.html">Contact</a>
+                <a href="../login.html">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">Administrator</p>
+                <h1>Academic Matrix</h1>
+                <p>Enter, store and manage each student's grades across the current subjects.</p>
+            </div>
+        </section>
+
+        <div class="container portal-page">
+            <nav class="portal-subnav" aria-label="Administrator pages">
+                <a href="../admin/registry.html">Student Registry</a>
+                <a href="../admin/matrix.html" class="current">Academic Matrix</a>
+                <a href="../admin/ledger.html">Financial Ledger</a>
+                <span class="who" id="whoAmI"></span>
+                <button type="button" id="logoutButton" class="portal-button small light">Log Out</button>
+            </nav>
+        </div>
+
+        <div class="container portal-page section-padding">
+            <section class="card">
+                <div class="card-heading">
+                    <h2>Grade Grid</h2>
+                    <div>
+                        <label for="classFilter">Class</label>
+                        <select id="classFilter">
+                            <option value="">All classes</option>
+                        </select>
+                    </div>
+                </div>
+                <p class="note">Scores are out of 100. Leave a box empty if there is no grade yet.</p>
+                <div class="table-wrap">
+                    <table class="matrix">
+                        <thead id="matrixHead"></thead>
+                        <tbody id="matrixBody"></tbody>
+                    </table>
+                </div>
+                <div class="button-row">
+                    <button type="button" id="saveGrades" class="portal-button">Save All Grades</button>
+                </div>
+                <p id="message" class="message" role="status"></p>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <a href="../index.html" class="footer-brand">EXCELSIOR HIGH SCHOOL</a>
+                <p>Age Animo — Do it with thy might.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About Us</a>
+                <a href="../about.html#teachers">Teachers</a>
+                <a href="../contact.html">Contact</a>
+                <a href="../login.html">Login</a>
+            </div>
+
+            <p class="copyright">© <span id="year"></span> Excelsior High School. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

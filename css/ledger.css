@@ -1,0 +1,179 @@
+:root {
+  --paid: #1f9d63;
+  --pending: #e8a317;
+  --outstanding: #c62828;
+}
+
+.ledger-page .card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--gold);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.ledger-page h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: var(--green-dark);
+  margin-bottom: 1rem;
+}
+
+.ledger-page .two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.ledger-page label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  margin-top: 0.8rem;
+}
+
+.ledger-page input,
+.ledger-page select {
+  width: 100%;
+  padding: 0.6rem 0.2rem;
+  border: 0;
+  border-bottom: 2px solid var(--border);
+  background: transparent;
+  font: inherit;
+}
+
+.ledger-page input:focus,
+.ledger-page select:focus {
+  outline: none;
+  border-bottom-color: var(--green);
+}
+
+.ledger-page .ledger-button {
+  margin-top: 1.2rem;
+  border: 0;
+  border-radius: 25px;
+  padding: 0.6rem 1.5rem;
+  background: var(--green);
+  color: var(--white);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ledger-page .ledger-button:hover {
+  background: var(--green-dark);
+}
+
+.ledger-page .ledger-button.danger {
+  margin-top: 0;
+  background: transparent;
+  color: var(--outstanding);
+  border: 2px solid var(--outstanding);
+}
+
+.ledger-page .ledger-button.danger:hover {
+  background: var(--outstanding);
+  color: var(--white);
+}
+
+.ledger-page .card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.ledger-page .card-heading h2 {
+  margin: 0;
+}
+
+.ledger-page .message {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.ledger-page .message.error {
+  color: var(--outstanding);
+}
+
+.ledger-page .message.success {
+  color: var(--paid);
+}
+
+.ledger-page .table-wrap {
+  overflow-x: auto;
+}
+
+.ledger-page table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ledger-page th {
+  text-align: left;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: var(--white);
+  background: var(--green);
+  padding: 0.7rem;
+}
+
+.ledger-page td {
+  padding: 0.8rem 0.7rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.ledger-page tbody tr:nth-child(even) {
+  background: var(--green-light);
+}
+
+.ledger-page .status {
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.ledger-page .status::before {
+  content: "\25CF  ";
+}
+
+.ledger-page .status.paid {
+  color: var(--paid);
+}
+
+.ledger-page .status.pending {
+  color: var(--pending);
+}
+
+.ledger-page .status.outstanding {
+  color: var(--outstanding);
+}
+
+/* Flashing effect for accounts that still owe money */
+.ledger-page .status.pending,
+.ledger-page .status.outstanding {
+  animation: flash 1s infinite;
+}
+
+@keyframes flash {
+  0%   { opacity: 1; }
+  50%  { opacity: 0.2; }
+  100% { opacity: 1; }
+}
+
+.ledger-page #transactionList {
+  list-style: none;
+}
+
+.ledger-page #transactionList li {
+  padding: 0.6rem 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+@media (max-width: 760px) {
+  .ledger-page .two-columns {
+    grid-template-columns: 1fr;
+  }
+}

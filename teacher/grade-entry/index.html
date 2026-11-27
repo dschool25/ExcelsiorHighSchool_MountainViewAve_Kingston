@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teacher Module Panel</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="../../js/auth.js" defer></script>
+</head>
+<body>
+
+  <div class="container">
+    <nav class="top-links" aria-label="Teacher pages">
+      <a href="../../index.html">Home</a>
+      <a href="../report-card.html">Report Card Generator</a>
+      <span id="whoAmI"></span>
+      <button type="button" id="logoutButton">Log Out</button>
+    </nav>
+
+    <h2>Teacher Module Panel</h2>
+
+    <div class="card">
+      <h3>Select Subject</h3>
+      <label for="subjectSelect">Available Subjects:</label>
+      <select id="subjectSelect" onchange="loadStudents()">
+        <option value="">-- Choose a Subject --</option>
+        <option value="CIT2011">CIT2011 - Web Programming</option>
+        <option value="CMP1024">CMP1024 - Programming 1</option>
+        <option value="MAT1047">MAT1047 - College Mathematics</option>
+      </select>
+    </div>
+
+    <div id="gradeSection" class="card hidden">
+      <h3>Enter Student Grades</h3>
+      <form id="gradeForm" onsubmit="saveGrades(event)">
+        <table>
+          <thead>
+            <tr>
+              <th>Student ID</th>
+              <th>Student Name</th>
+              <th>Score (0 - 100)</th>
+            </tr>
+          </thead>
+          <tbody id="studentTableBody">
+          </tbody>
+        </table>
+        <button type="submit">Save Batch Grades</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>Saved Grades</h3>
+      <ul id="savedLog"></ul>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

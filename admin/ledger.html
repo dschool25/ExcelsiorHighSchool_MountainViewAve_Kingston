@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Financial Ledger | Excelsior High School</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/ledger.css">
+    <link rel="stylesheet" href="../css/portal.css">
+    <script src="../js/main.js" defer></script>
+    <script src="../js/auth.js" defer></script>
+    <script src="../js/ledger.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="../index.html" class="brand">
+                <img src="../assets/ekkicrest.jpg" alt="Excelsior High School crest" class="school-crest">
+                <span class="brand-name">EXCELSIOR HIGH SCHOOL<small>Jamaica</small></span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+            <nav class="main-nav">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About Us</a>
+                <a href="../about.html#teachers">Teachers</a>
+                <a href="../contact.html">Contact</a>
+                <a href="../login.html">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="container">
+                <p class="eyebrow">Administrator</p>
+                <h1>Financial Ledger</h1>
+                <p>Track school tuition, payments and each student's account status.</p>
+            </div>
+        </section>
+
+        <div class="container portal-page">
+            <nav class="portal-subnav" aria-label="Administrator pages">
+                <a href="../admin/registry.html">Student Registry</a>
+                <a href="../admin/matrix.html">Academic Matrix</a>
+                <a href="../admin/ledger.html" class="current">Financial Ledger</a>
+                <span class="who" id="whoAmI"></span>
+                <button type="button" id="logoutButton" class="portal-button small light">Log Out</button>
+            </nav>
+        </div>
+
+        <div class="container ledger-page section-padding">
+            <div class="two-columns">
+                <section class="card">
+                    <h2>Add Student Tuition</h2>
+                    <form id="studentForm">
+                        <label for="studentId">Student ID</label>
+                        <input id="studentId" type="text" placeholder="e.g., 1001">
+
+                        <label for="studentName">Student Name</label>
+                        <input id="studentName" type="text" placeholder="e.g., Jordan Smith">
+
+                        <label for="tuition">Total Tuition (JMD)</label>
+                        <input id="tuition" type="number" min="1" placeholder="e.g., 50000">
+
+                        <button type="submit" class="ledger-button">Add Student</button>
+                    </form>
+                </section>
+
+                <section class="card">
+                    <h2>Record a Payment</h2>
+                    <form id="paymentForm">
+                        <label for="payStudent">Student</label>
+                        <select id="payStudent">
+                            <option value="">Select a student</option>
+                        </select>
+
+                        <label for="payAmount">Amount Paid (JMD)</label>
+                        <input id="payAmount" type="number" min="1" placeholder="e.g., 10000">
+
+                        <button type="submit" class="ledger-button">Record Payment</button>
+                    </form>
+                    <p id="message" class="message" role="status"></p>
+                </section>
+            </div>
+
+            <section class="card">
+                <div class="card-heading">
+                    <h2>Student Accounts</h2>
+                    <button type="button" id="clearLedger" class="ledger-button danger">Clear Ledger</button>
+                </div>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Tuition</th>
+                                <th>Paid</th>
+                                <th>Balance</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="ledgerBody">
+                            <tr><td colspan="6">No students added yet.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Transaction History</h2>
+                <ul id="transactionList">
+                    <li>No payments recorded yet.</li>
+                </ul>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div>
+                <a href="../index.html" class="footer-brand">EXCELSIOR HIGH SCHOOL</a>
+                <p>Age Animo — Do it with thy might.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="../index.html">Home</a>
+                <a href="../about.html">About Us</a>
+                <a href="../about.html#teachers">Teachers</a>
+                <a href="../contact.html">Contact</a>
+                <a href="../login.html">Login</a>
+            </div>
+
+            <p class="copyright">© <span id="year"></span> Excelsior High School. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
